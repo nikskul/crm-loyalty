@@ -4,3 +4,20 @@ plugins {
 
 version = '0.0.1-SNAPSHOT'
 description = 'Сервис системы лояльности'
+
+dependencies {
+    implementation(libs.spring.boot.web)
+    implementation(libs.spring.boot.data)
+    implementation(libs.spring.boot.log4j2)
+
+    implementation(libs.spring.doc)
+
+    runtimeOnly(libs.postgresql)
+    implementation(libs.flyway)
+
+    testImplementation(libs.spring.boot.test)
+    testImplementation(libs.testcontainers)
+    testImplementation(libs.testcontainers.psql)
+    testImplementation(libs.junit.jupiter)
+    testRuntimeOnly(libs.junit.platform.launcher)
+}

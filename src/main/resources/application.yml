@@ -1,0 +1,19 @@
+server:
+  port: ${$APPLICATION_PORT}
+
+spring:
+  application:
+    name: loyalty
+  jpa:
+    open-in-view: off
+    hibernate:
+      ddl-auto: validate
+  datasource:
+    url: "env:DATABASE_URL"
+    username: "env:DATABASE_USERNAME"
+    password: "env:DATABASE_PASSWORD"
+    driver-class-name: org.postgresql.Driver
+  flyway:
+    url: "env:DATABASE_URL"
+    user: "env:DATABASE_USERNAME"
+    password: "env:DATABASE_PASSWORD"
